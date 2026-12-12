@@ -12,12 +12,24 @@
 
 两个成品包，**不用装 Python、不用装 JDK、不用编译**：
 
-| 平台 | 下载 | 用法 |
-|---|---|---|
-| Windows | `LinkFish_Windows_v1.8.0.zip` | 解压 → 进 `内网互传` 文件夹 → 双击 `内网互传.exe` |
-| Android | `LinkFish_Android_v1.7.0.apk` | 传到手机点安装 → 打开即自动搜电脑 |
+### 👉 下载页：<https://github.com/dykx2026/LinkFish/releases/latest>
+
+点开页面底部 **Assets**，下这两个就行：
+
+| 平台 | 文件名 | 大小 | 用法 |
+|---|---|---|---|
+| **Windows** | `LinkFish_Windows_v1.8.0.zip` | 207 MB | 解压 → 进 `内网互传` 文件夹 → 双击 **`内网互传.exe`** |
+| **Android** | `LinkFish_Android_v1.7.0.apk` | 33 KB | 传到手机点安装 → 打开即自动搜电脑 |
 
 > Windows 包已自带 Python 运行时和 ffmpeg，解压后就是一个文件夹里一个 exe，没有散装源码。
+> **不要把 `内网互传.exe` 单独拖出来**，它必须和同目录的 `_internal` 文件夹待在一起。
+
+**哪个才是真正的程序？**
+
+- 电脑端：`内网互传.exe`（解压出来的那个），双击它。**不是**源码里的 `LinkFish.py`——那个是开发入口，需要自备 Python 才能跑。
+- 手机端：`LinkFish_Android_v1.7.0.apk`，装完桌面图标叫「互传」。
+
+下载不了（国内网络打不开 releases 页）时：访问仓库主页 <https://github.com/dykx2026/LinkFish>，点右侧 **Releases** → 最新版本 → 下拉找 **Assets**，同样能下。详见 [`使用说明.md`](使用说明.md) 第一节。
 
 ---
 
