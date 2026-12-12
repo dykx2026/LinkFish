@@ -14,8 +14,8 @@
 
 | 平台 | 下载 | 用法 |
 |---|---|---|
-| Windows | `内网互传_Windows_v1.8.0.zip` | 解压 → 进 `内网互传` 文件夹 → 双击 `内网互传.exe` |
-| Android | `互传_安卓_v1.7.0.apk` | 传到手机点安装 → 打开即自动搜电脑 |
+| Windows | `LinkFish_Windows_v1.8.0.zip` | 解压 → 进 `内网互传` 文件夹 → 双击 `内网互传.exe` |
+| Android | `LinkFish_Android_v1.7.0.apk` | 传到手机点安装 → 打开即自动搜电脑 |
 
 > Windows 包已自带 Python 运行时和 ffmpeg，解压后就是一个文件夹里一个 exe，没有散装源码。
 

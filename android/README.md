@@ -1,6 +1,6 @@
 # 手机端（Android）
 
-预编译好的安装包：`互传_安卓_v1.7.0.apk`
+预编译好的安装包：`LinkFish_Android_v1.7.0.apk`
 
 ## 安装
 

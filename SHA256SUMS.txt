@@ -1,0 +1,10 @@
+内网互传 / LinkFish v1.8.0  SHA256
+
+LinkFish_Windows_v1.8.0.zip  1b45add0ea45598a942a59a9dbd51bfb30252ca2ce959f690f4faac267c42026  217280058 bytes
+
+LinkFish_Android_v1.7.0.apk  f1ffb6e53efeb1d32257f09b4e6c60e706edbff15edee1647b60d52a049fbaef  33375 bytes
+
+校验方法：
+  Windows  certutil -hashfile <file> SHA256
+  macOS    shasum -a 256 <file>
+  Linux    sha256sum <file>
